@@ -37,7 +37,7 @@ You can also get every release from the [Latest Releases Page](https://github.co
 ## Preview
 
 <div align="center">
-  <img src="https://github.com/Velo-Client/Velo-Client/blob/main/Velo-Client-Dashboard.png?raw=true" alt="Velo Client Dashboard" width="900" />
+  <img src="https://github.com/Velo-Client/Velo-Client/blob/main/Velo-Client-Dashboard-New.png" alt="Velo Client Dashboard" width="900" />
 </div>
 
 ## About the Source Code and Security
