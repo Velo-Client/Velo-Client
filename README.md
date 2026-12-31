@@ -32,7 +32,7 @@ The official website is the easiest way to grab the latest build:
 
 You can also get every release from the [Latest Releases Page](https://github.com/Velo-Client/Velo-Client/releases/latest).
 
-**Velo Client is only distributed through this GitHub repository and the official website above.** Any other source claiming to offer Velo Client is unauthorized.
+**Velo Client is only distributed through this GitHub repository and the official website above.** Any other source claiming to offer Velo Client is lying.
 
 ## Preview
 
@@ -44,7 +44,7 @@ You can also get every release from the [Latest Releases Page](https://github.co
 
 Velo Client is closed source. The source is not published publicly, mostly for safety and anti theft reasons.
 
-Because the binaries are protected using code obfuscation to prevent unauthorized tampering, **some antivirus programs and Windows SmartScreen may flag the executable as a false positive**. This is normal behavior for obfuscated software. If you trust this repository and the official website, you can safely bypass the warning to run the application.
+Because the binaries are protected using code obfuscation to prevent unauthorized tampering, **some antivirus programs and Windows SmartScreen may flag the executable as a false positive**. This is normal behavior for obfuscated software. If you trust this repository and the official website, you can safely bypass the warning to run the application. You **ARE** allowed to try decompile, use VMS to test it but you are still not allowed take that source code to build a competing launcher with our own code or claim it as yours.
 
 ## Getting Started
 
